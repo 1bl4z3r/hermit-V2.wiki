@@ -1,5 +1,4 @@
-These are a list of sites using hermit-V2. To add your site here, refer to : [#sites-using-hermit-v2](https://github.com/1bl4z3r/hermit-V2/wiki#sites-using-hermit-v2)
-
+These are a list of sites using hermit-V2. To add your site here, create an [Issue](https://github.com/1bl4z3r/hermit-V2/issues/new?assignees=1bl4z3r&labels=hermit-V2+sites&projects=&template=add-remove-sites-using-hermit-v2.md&title=Add+to+Sites+using+hermit-V2+%7C+Remove+from+Sites+using+hermit-V2)
 ### Site list
 
 ***
