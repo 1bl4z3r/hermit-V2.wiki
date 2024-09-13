@@ -13,3 +13,6 @@ These are a list of sites using hermit-V2. To add your site here, create an [Iss
 
 - Adam H. Sparks - [https://adamhsparks.netlify.app/](https://adamhsparks.netlify.app/)
 > Biometry, agricultural data analysis, systems and plant disease modelling, and professional cat herding
+
+- Omega9 - [https://omega9.web.app](https://omega9.web.app)
+> Personal page, articles about music and music software or just software, links.
