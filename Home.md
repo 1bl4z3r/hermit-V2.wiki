@@ -16,3 +16,6 @@ These are a list of sites using hermit-V2. To add your site here, create an [Iss
 
 - Omega9 - [https://omega9.web.app](https://omega9.web.app)
 > Personal page, articles about music and music software or just software, links.
+
+- Ratuthomm - [https://huanglei.rocks](https://huanglei.rocks)
+> Posts about database development and some photos.
