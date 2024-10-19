@@ -20,5 +20,5 @@ These are a list of sites using hermit-V2. To add your site here, create an [Iss
 - Ratuthomm - [https://huanglei.rocks](https://huanglei.rocks)
 > Posts about database development and some photos.
 
-- XVRCSite - [https://angezanetti.com](https://angezanetti.com)
+- XVRC - [https://angezanetti.com](https://angezanetti.com)
 > Personal blog, of a tech entrepreneur (me). I share insights on startups, tech projects, and entrepreneurship while showcasing my current ventures. I also include various tutorials and reflections.
