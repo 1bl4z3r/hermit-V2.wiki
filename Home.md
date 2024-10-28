@@ -8,7 +8,7 @@ These are a list of sites using hermit-V2. To add your site here, create an [Iss
 - BLZR - [blzr.sbs](https://blzr.sbs)
 > A small tech blog from BLZR/1BL4Z3R where they write how tech & life intertwines.
 
-- 8 Hobbies - [www.8hobbies.com](https://www.8hobbies.com/)
+- 8 Hobbies, LLC - [www.8hobbies.com](https://www.8hobbies.com/)
 > Homepage of 8 Hobbies, dedicated to web technology and open source.
 
 - Adam H. Sparks - [https://adamhsparks.netlify.app/](https://adamhsparks.netlify.app/)
