@@ -22,3 +22,6 @@ These are a list of sites using hermit-V2. To add your site here, create an [Iss
 
 - XVRC - [https://angezanetti.com](https://angezanetti.com)
 > Personal blog, of a tech entrepreneur (me). I share insights on startups, tech projects, and entrepreneurship while showcasing my current ventures. I also include various tutorials and reflections.
+
+- Rafelia AI LOL's - [https://raf-97414.github.io/en/](https://raf-97414.github.io/en/)
+> My portfolio highlights AI-driven projects and a passion for making AI research/news fun and simple.
