@@ -25,3 +25,6 @@ These are a list of sites using hermit-V2. To add your site here, create an [Iss
 
 - Rafelia AI LOL's - [https://raf-97414.github.io/en/](https://raf-97414.github.io/en/)
 > My portfolio highlights AI-driven projects and a passion for making AI research/news fun and simple.
+
+- mcalogs - [https://mcalogs.com/](https://mcalogs.com/)
+> stream of consciousness hobby posts
