@@ -28,3 +28,6 @@ These are a list of sites using hermit-V2. To add your site here, create an [Iss
 
 - mcalogs - [https://mcalogs.com/](https://mcalogs.com/)
 > stream of consciousness hobby posts
+
+- Lindsay Smith - [https://smithlindsay.github.io/website/](https://smithlindsay.github.io/website/)
+> academic/professional personal website -- physics of ML/AI research
