@@ -31,3 +31,6 @@ These are a list of sites using hermit-V2. To add your site here, create an [Iss
 
 - Lindsay Smith - [https://smithlindsay.github.io/website/](https://smithlindsay.github.io/website/)
 > academic/professional personal website -- physics of ML/AI research
+
+- Xinyu Li's Blog - [https://xinyu-li-123.github.io/en/](https://xinyu-li-123.github.io/en/)
+> Posts about cs-related stuff. Mainly used as a personal blog where I keep my learning notes. I also customize the theme a bit so that my website looks like a typical folder on a computer: there are nested folder, each folder contains folder and files (i.e. blogs).
